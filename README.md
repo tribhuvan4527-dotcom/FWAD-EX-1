@@ -40,6 +40,21 @@ Step 10:
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 PROGRAM:
+## PROGRAM
+
+### 1. server.py
+
+```python
+from http.server import HTTPServer, SimpleHTTPRequestHandler
+
+server = HTTPServer(("127.0.0.1", 8000),
+                    SimpleHTTPRequestHandler)
+
+print("Web Server Started!")
+print("Open http://127.0.0.1:8000")
+
+server.serve_forever()
+
 
 <!DOCTYPE html>
 <html>
